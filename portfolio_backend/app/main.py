@@ -6,7 +6,7 @@ from app.routers.requests import router as requests_router
 
 # Base.metadata.create_all(bind = engine) # create the tables
 app = FastAPI()
-origins ="http://localhost:3000"
+origins =["http://localhost:3000", "https://johnmuchiri.vercel.app"]
 
 app.add_middleware(
   CORSMiddleware,
