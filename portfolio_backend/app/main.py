@@ -4,7 +4,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.routers.users import router as users_router
 from app.routers.requests import router as requests_router
 
-Base.metadata.create_all(bind = engine) # create the tables
+# Base.metadata.create_all(bind = engine) # create the tables
 app = FastAPI()
 origins ="http://localhost:3000"
 
